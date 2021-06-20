@@ -1,0 +1,1 @@
+[Use this web version instead!](https://lr-does-not-oof.trinket.io/sites/mobilecalc)
